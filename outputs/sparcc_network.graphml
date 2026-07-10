@@ -1,0 +1,439 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d4" for="edge" attr.name="Method" attr.type="string"/>
+<key id="d3" for="edge" attr.name="Absolute_Correlation_Score" attr.type="double"/>
+<key id="d2" for="edge" attr.name="Sign_Score" attr.type="long"/>
+<key id="d1" for="edge" attr.name="Correlation_Score" attr.type="double"/>
+<key id="d0" for="node" attr.name="node_names" attr.type="string"/>
+<graph edgedefault="directed"><node id="Met_01">
+  <data key="d0">Met_01</data>
+</node>
+<node id="Strain_01">
+  <data key="d0">Strain_01</data>
+</node>
+<node id="Met_02">
+  <data key="d0">Met_02</data>
+</node>
+<node id="Met_03">
+  <data key="d0">Met_03</data>
+</node>
+<node id="Met_04">
+  <data key="d0">Met_04</data>
+</node>
+<node id="Met_05">
+  <data key="d0">Met_05</data>
+</node>
+<node id="Met_06">
+  <data key="d0">Met_06</data>
+</node>
+<node id="Met_07">
+  <data key="d0">Met_07</data>
+</node>
+<node id="Met_08">
+  <data key="d0">Met_08</data>
+</node>
+<node id="Strain_02">
+  <data key="d0">Strain_02</data>
+</node>
+<node id="Strain_03">
+  <data key="d0">Strain_03</data>
+</node>
+<node id="Strain_04">
+  <data key="d0">Strain_04</data>
+</node>
+<node id="Strain_05">
+  <data key="d0">Strain_05</data>
+</node>
+<node id="Strain_06">
+  <data key="d0">Strain_06</data>
+</node>
+<node id="Strain_07">
+  <data key="d0">Strain_07</data>
+</node>
+<node id="Strain_08">
+  <data key="d0">Strain_08</data>
+</node>
+<edge source="Met_01" target="Strain_01" id="primary">
+  <data key="d1">0.8046793284641622</data>
+  <data key="d2">1</data>
+  <data key="d3">0.8046793284641622</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_01" target="Strain_02" id="primary">
+  <data key="d1">-0.9604108668205599</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9604108668205599</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_01" target="Strain_03" id="primary">
+  <data key="d1">-0.9261373077352794</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9261373077352794</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_01" target="Strain_04" id="primary">
+  <data key="d1">0.8623165149307181</data>
+  <data key="d2">1</data>
+  <data key="d3">0.8623165149307181</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_01" target="Strain_05" id="primary">
+  <data key="d1">0.7009871499899846</data>
+  <data key="d2">1</data>
+  <data key="d3">0.7009871499899846</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_01" target="Strain_06" id="primary">
+  <data key="d1">-0.8317087679843574</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.8317087679843574</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_01" target="Strain_07" id="primary">
+  <data key="d1">0.7346670051456262</data>
+  <data key="d2">1</data>
+  <data key="d3">0.7346670051456262</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_01" target="Strain_08" id="primary">
+  <data key="d1">-0.8276711917193439</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.8276711917193439</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_02" target="Strain_01" id="primary">
+  <data key="d1">-0.8326412063266286</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.8326412063266286</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_02" target="Strain_02" id="primary">
+  <data key="d1">0.9199239065811137</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9199239065811137</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_02" target="Strain_03" id="primary">
+  <data key="d1">0.945925872848625</data>
+  <data key="d2">1</data>
+  <data key="d3">0.945925872848625</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_02" target="Strain_04" id="primary">
+  <data key="d1">-0.8699183111430905</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.8699183111430905</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_02" target="Strain_05" id="primary">
+  <data key="d1">-0.7475028894803911</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.7475028894803911</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_02" target="Strain_06" id="primary">
+  <data key="d1">0.9129983533719012</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9129983533719012</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_02" target="Strain_07" id="primary">
+  <data key="d1">-0.7552319715584572</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.7552319715584572</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_02" target="Strain_08" id="primary">
+  <data key="d1">0.8020437029342149</data>
+  <data key="d2">1</data>
+  <data key="d3">0.8020437029342149</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_03" target="Strain_01" id="primary">
+  <data key="d1">0.664481800069271</data>
+  <data key="d2">1</data>
+  <data key="d3">0.664481800069271</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_03" target="Strain_02" id="primary">
+  <data key="d1">-0.9028337836545749</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9028337836545749</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_03" target="Strain_03" id="primary">
+  <data key="d1">-0.8896797192709694</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.8896797192709694</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_03" target="Strain_04" id="primary">
+  <data key="d1">0.8296411209189484</data>
+  <data key="d2">1</data>
+  <data key="d3">0.8296411209189484</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_03" target="Strain_05" id="primary">
+  <data key="d1">0.7790790461057738</data>
+  <data key="d2">1</data>
+  <data key="d3">0.7790790461057738</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_03" target="Strain_06" id="primary">
+  <data key="d1">-0.7997504565313668</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.7997504565313668</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_03" target="Strain_07" id="primary">
+  <data key="d1">0.727198654415195</data>
+  <data key="d2">1</data>
+  <data key="d3">0.727198654415195</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_03" target="Strain_08" id="primary">
+  <data key="d1">-0.800741952958529</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.800741952958529</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_04" target="Strain_01" id="primary">
+  <data key="d1">-0.8197956822233771</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.8197956822233771</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_04" target="Strain_02" id="primary">
+  <data key="d1">0.9003044489566052</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9003044489566052</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_04" target="Strain_03" id="primary">
+  <data key="d1">0.9587981300560238</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9587981300560238</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_04" target="Strain_04" id="primary">
+  <data key="d1">-0.862477677195615</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.862477677195615</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_04" target="Strain_05" id="primary">
+  <data key="d1">-0.7710739781381221</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.7710739781381221</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_04" target="Strain_06" id="primary">
+  <data key="d1">0.92417912777035</data>
+  <data key="d2">1</data>
+  <data key="d3">0.92417912777035</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_04" target="Strain_07" id="primary">
+  <data key="d1">-0.7750814864625587</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.7750814864625587</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_04" target="Strain_08" id="primary">
+  <data key="d1">0.8041646889051818</data>
+  <data key="d2">1</data>
+  <data key="d3">0.8041646889051818</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_05" target="Strain_01" id="primary">
+  <data key="d1">0.8357471664202091</data>
+  <data key="d2">1</data>
+  <data key="d3">0.8357471664202091</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_05" target="Strain_02" id="primary">
+  <data key="d1">-0.9218006120555802</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9218006120555802</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_05" target="Strain_03" id="primary">
+  <data key="d1">-0.9650497670127588</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9650497670127588</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_05" target="Strain_04" id="primary">
+  <data key="d1">0.8884631379235285</data>
+  <data key="d2">1</data>
+  <data key="d3">0.8884631379235285</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_05" target="Strain_05" id="primary">
+  <data key="d1">0.6272333582084977</data>
+  <data key="d2">1</data>
+  <data key="d3">0.6272333582084977</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_05" target="Strain_06" id="primary">
+  <data key="d1">-0.8989268804132952</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.8989268804132952</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_05" target="Strain_07" id="primary">
+  <data key="d1">0.7801542739188508</data>
+  <data key="d2">1</data>
+  <data key="d3">0.7801542739188508</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_05" target="Strain_08" id="primary">
+  <data key="d1">-0.7746812041886909</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.7746812041886909</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_06" target="Strain_01" id="primary">
+  <data key="d1">0.688003691186126</data>
+  <data key="d2">1</data>
+  <data key="d3">0.688003691186126</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_06" target="Strain_02" id="primary">
+  <data key="d1">-0.8890596823083524</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.8890596823083524</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_06" target="Strain_03" id="primary">
+  <data key="d1">-0.8653112652553374</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.8653112652553374</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_06" target="Strain_04" id="primary">
+  <data key="d1">0.8592915648608951</data>
+  <data key="d2">1</data>
+  <data key="d3">0.8592915648608951</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_06" target="Strain_05" id="primary">
+  <data key="d1">0.6733516431110281</data>
+  <data key="d2">1</data>
+  <data key="d3">0.6733516431110281</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_06" target="Strain_06" id="primary">
+  <data key="d1">-0.783879414426216</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.783879414426216</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_06" target="Strain_07" id="primary">
+  <data key="d1">0.6129059788153406</data>
+  <data key="d2">1</data>
+  <data key="d3">0.6129059788153406</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_06" target="Strain_08" id="primary">
+  <data key="d1">-0.7401584041064729</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.7401584041064729</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_07" target="Strain_01" id="primary">
+  <data key="d1">-0.7600072590420174</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.7600072590420174</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_07" target="Strain_02" id="primary">
+  <data key="d1">0.8511309230115635</data>
+  <data key="d2">1</data>
+  <data key="d3">0.8511309230115635</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_07" target="Strain_03" id="primary">
+  <data key="d1">0.9106548202174147</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9106548202174147</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_07" target="Strain_04" id="primary">
+  <data key="d1">-0.755862106663443</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.755862106663443</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_07" target="Strain_05" id="primary">
+  <data key="d1">-0.7555731776894618</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.7555731776894618</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_07" target="Strain_06" id="primary">
+  <data key="d1">0.8704529062259644</data>
+  <data key="d2">1</data>
+  <data key="d3">0.8704529062259644</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_07" target="Strain_07" id="primary">
+  <data key="d1">-0.8399708527670857</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.8399708527670857</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_07" target="Strain_08" id="primary">
+  <data key="d1">0.7653470397457329</data>
+  <data key="d2">1</data>
+  <data key="d3">0.7653470397457329</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_08" target="Strain_01" id="primary">
+  <data key="d1">0.8095053417530407</data>
+  <data key="d2">1</data>
+  <data key="d3">0.8095053417530407</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_08" target="Strain_02" id="primary">
+  <data key="d1">-0.8352344381308663</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.8352344381308663</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_08" target="Strain_03" id="primary">
+  <data key="d1">-0.9132885777541498</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9132885777541498</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_08" target="Strain_04" id="primary">
+  <data key="d1">0.7098233697889791</data>
+  <data key="d2">1</data>
+  <data key="d3">0.7098233697889791</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_08" target="Strain_05" id="primary">
+  <data key="d1">0.8345369245677484</data>
+  <data key="d2">1</data>
+  <data key="d3">0.8345369245677484</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_08" target="Strain_06" id="primary">
+  <data key="d1">-0.7999315089461367</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.7999315089461367</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_08" target="Strain_07" id="primary">
+  <data key="d1">0.6824481840417899</data>
+  <data key="d2">1</data>
+  <data key="d3">0.6824481840417899</data>
+  <data key="d4">sparcc</data>
+</edge>
+<edge source="Met_08" target="Strain_08" id="primary">
+  <data key="d1">-0.8242944651758738</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.8242944651758738</data>
+  <data key="d4">sparcc</data>
+</edge>
+</graph></graphml>

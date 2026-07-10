@@ -1,0 +1,634 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d7" for="edge" attr.name="Method" attr.type="string"/>
+<key id="d6" for="edge" attr.name="R2" attr.type="double"/>
+<key id="d5" for="edge" attr.name="BH_Corrected_P_Value" attr.type="string"/>
+<key id="d4" for="edge" attr.name="P_Value" attr.type="string"/>
+<key id="d3" for="edge" attr.name="Absolute_Correlation_Score" attr.type="double"/>
+<key id="d2" for="edge" attr.name="Sign_Score" attr.type="long"/>
+<key id="d1" for="edge" attr.name="Correlation_Score" attr.type="double"/>
+<key id="d0" for="node" attr.name="node_names" attr.type="string"/>
+<graph edgedefault="directed"><node id="Met_01">
+  <data key="d0">Met_01</data>
+</node>
+<node id="Strain_01">
+  <data key="d0">Strain_01</data>
+</node>
+<node id="Met_02">
+  <data key="d0">Met_02</data>
+</node>
+<node id="Met_03">
+  <data key="d0">Met_03</data>
+</node>
+<node id="Met_04">
+  <data key="d0">Met_04</data>
+</node>
+<node id="Met_05">
+  <data key="d0">Met_05</data>
+</node>
+<node id="Met_06">
+  <data key="d0">Met_06</data>
+</node>
+<node id="Met_07">
+  <data key="d0">Met_07</data>
+</node>
+<node id="Met_08">
+  <data key="d0">Met_08</data>
+</node>
+<node id="Strain_02">
+  <data key="d0">Strain_02</data>
+</node>
+<node id="Strain_03">
+  <data key="d0">Strain_03</data>
+</node>
+<node id="Strain_04">
+  <data key="d0">Strain_04</data>
+</node>
+<node id="Strain_05">
+  <data key="d0">Strain_05</data>
+</node>
+<node id="Strain_06">
+  <data key="d0">Strain_06</data>
+</node>
+<node id="Strain_07">
+  <data key="d0">Strain_07</data>
+</node>
+<node id="Strain_08">
+  <data key="d0">Strain_08</data>
+</node>
+<edge source="Met_01" target="Strain_01" id="primary">
+  <data key="d1">0.9965019026814624</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9965019026814624</data>
+  <data key="d4">6.52e-10</data>
+  <data key="d5">9.49e-10</data>
+  <data key="d6">0.9930160420477748</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_01" target="Strain_02" id="primary">
+  <data key="d1">-0.9997273796488632</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9997273796488632</data>
+  <data key="d4">2.42e-14</data>
+  <data key="d5">1.93e-13</data>
+  <data key="d6">0.9994548336195822</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_01" target="Strain_03" id="primary">
+  <data key="d1">-0.9998059212796707</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9998059212796707</data>
+  <data key="d4">6.21e-15</data>
+  <data key="d5">1.26e-14</data>
+  <data key="d6">0.9996118802258911</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_01" target="Strain_04" id="primary">
+  <data key="d1">0.9962273880007336</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9962273880007336</data>
+  <data key="d4">8.82e-10</data>
+  <data key="d5">1.25e-09</data>
+  <data key="d6">0.9924690086027642</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_01" target="Strain_05" id="primary">
+  <data key="d1">0.9964332110310921</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9964332110310921</data>
+  <data key="d4">7.05e-10</data>
+  <data key="d5">1.02e-09</data>
+  <data key="d6">0.9928791440457329</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_01" target="Strain_06" id="primary">
+  <data key="d1">-0.9995887416699538</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9995887416699538</data>
+  <data key="d4">1.25e-13</data>
+  <data key="d5">3.07e-13</data>
+  <data key="d6">0.9991776524733217</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_01" target="Strain_07" id="primary">
+  <data key="d1">0.9963622110624364</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9963622110624364</data>
+  <data key="d4">7.63e-10</data>
+  <data key="d5">1.08e-09</data>
+  <data key="d6">0.992737655633227</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_01" target="Strain_08" id="primary">
+  <data key="d1">-0.9973882774793555</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9973882774793555</data>
+  <data key="d4">2.03e-10</data>
+  <data key="d5">5.18e-10</data>
+  <data key="d6">0.994783376053236</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_02" target="Strain_01" id="primary">
+  <data key="d1">-0.9961576529251805</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9961576529251805</data>
+  <data key="d4">9.49e-10</data>
+  <data key="d5">9.49e-10</data>
+  <data key="d6">0.9923300694814045</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_02" target="Strain_02" id="primary">
+  <data key="d1">0.9995430660031027</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9995430660031027</data>
+  <data key="d4">1.91e-13</data>
+  <data key="d5">3.81e-13</data>
+  <data key="d6">0.999086340794883</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_02" target="Strain_03" id="primary">
+  <data key="d1">0.9998051360549388</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9998051360549388</data>
+  <data key="d4">6.31e-15</data>
+  <data key="d5">1.26e-14</data>
+  <data key="d6">0.9996103100818348</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_02" target="Strain_04" id="primary">
+  <data key="d1">-0.9958855908731287</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9958855908731287</data>
+  <data key="d4">1.25e-09</data>
+  <data key="d5">1.25e-09</data>
+  <data key="d6">0.9917881101087206</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_02" target="Strain_05" id="primary">
+  <data key="d1">-0.9960837325068421</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9960837325068421</data>
+  <data key="d4">1.02e-09</data>
+  <data key="d5">1.02e-09</data>
+  <data key="d6">0.9921828021647622</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_02" target="Strain_06" id="primary">
+  <data key="d1">0.9995670430928224</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9995670430928224</data>
+  <data key="d4">1.54e-13</data>
+  <data key="d5">3.07e-13</data>
+  <data key="d6">0.9991342736373283</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_02" target="Strain_07" id="primary">
+  <data key="d1">-0.996036064161801</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.996036064161801</data>
+  <data key="d4">1.08e-09</data>
+  <data key="d5">1.08e-09</data>
+  <data key="d6">0.9920878411109314</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_02" target="Strain_08" id="primary">
+  <data key="d1">0.9969267372354751</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9969267372354751</data>
+  <data key="d4">3.89e-10</data>
+  <data key="d5">5.18e-10</data>
+  <data key="d6">0.99386291941497</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_03" target="Strain_01" id="primary">
+  <data key="d1">0.998469477223178</data>
+  <data key="d2">1</data>
+  <data key="d3">0.998469477223178</data>
+  <data key="d4">2.40e-11</data>
+  <data key="d5">4.79e-11</data>
+  <data key="d6">0.9969412969463264</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_03" target="Strain_02" id="primary">
+  <data key="d1">-0.9925304630830267</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9925304630830267</data>
+  <data key="d4">1.35e-08</data>
+  <data key="d5">1.35e-08</data>
+  <data key="d6">0.9851167201478075</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_03" target="Strain_03" id="primary">
+  <data key="d1">-0.9919900078030102</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9919900078030102</data>
+  <data key="d4">1.78e-08</data>
+  <data key="d5">1.78e-08</data>
+  <data key="d6">0.9840441755810162</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_03" target="Strain_04" id="primary">
+  <data key="d1">0.9982688762225762</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9982688762225762</data>
+  <data key="d4">3.92e-11</data>
+  <data key="d5">7.84e-11</data>
+  <data key="d6">0.9965407492346852</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_03" target="Strain_05" id="primary">
+  <data key="d1">0.998345489653584</data>
+  <data key="d2">1</data>
+  <data key="d3">0.998345489653584</data>
+  <data key="d4">3.27e-11</data>
+  <data key="d5">6.54e-11</data>
+  <data key="d6">0.9966937167116545</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_03" target="Strain_06" id="primary">
+  <data key="d1">-0.9926814974728657</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9926814974728657</data>
+  <data key="d4">1.24e-08</data>
+  <data key="d5">1.24e-08</data>
+  <data key="d6">0.9854165554249711</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_03" target="Strain_07" id="primary">
+  <data key="d1">0.9971872480078654</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9971872480078654</data>
+  <data key="d4">2.73e-10</data>
+  <data key="d5">5.46e-10</data>
+  <data key="d6">0.9943824075895</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_03" target="Strain_08" id="primary">
+  <data key="d1">-0.9963650198371155</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9963650198371155</data>
+  <data key="d4">7.60e-10</data>
+  <data key="d5">7.60e-10</data>
+  <data key="d6">0.9927432527550155</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_04" target="Strain_01" id="primary">
+  <data key="d1">-0.9961576529251805</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9961576529251805</data>
+  <data key="d4">9.49e-10</data>
+  <data key="d5">9.49e-10</data>
+  <data key="d6">0.9923300694814045</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_04" target="Strain_02" id="primary">
+  <data key="d1">0.9995430660031027</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9995430660031027</data>
+  <data key="d4">1.91e-13</data>
+  <data key="d5">3.81e-13</data>
+  <data key="d6">0.999086340794883</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_04" target="Strain_03" id="primary">
+  <data key="d1">0.9998051360549388</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9998051360549388</data>
+  <data key="d4">6.31e-15</data>
+  <data key="d5">1.26e-14</data>
+  <data key="d6">0.9996103100818348</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_04" target="Strain_04" id="primary">
+  <data key="d1">-0.9958855908731287</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9958855908731287</data>
+  <data key="d4">1.25e-09</data>
+  <data key="d5">1.25e-09</data>
+  <data key="d6">0.9917881101087206</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_04" target="Strain_05" id="primary">
+  <data key="d1">-0.9960837325068421</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9960837325068421</data>
+  <data key="d4">1.02e-09</data>
+  <data key="d5">1.02e-09</data>
+  <data key="d6">0.9921828021647622</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_04" target="Strain_06" id="primary">
+  <data key="d1">0.9995670430928224</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9995670430928224</data>
+  <data key="d4">1.54e-13</data>
+  <data key="d5">3.07e-13</data>
+  <data key="d6">0.9991342736373283</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_04" target="Strain_07" id="primary">
+  <data key="d1">-0.996036064161801</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.996036064161801</data>
+  <data key="d4">1.08e-09</data>
+  <data key="d5">1.08e-09</data>
+  <data key="d6">0.9920878411109314</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_04" target="Strain_08" id="primary">
+  <data key="d1">0.9969267372354751</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9969267372354751</data>
+  <data key="d4">3.89e-10</data>
+  <data key="d5">5.18e-10</data>
+  <data key="d6">0.99386291941497</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_05" target="Strain_01" id="primary">
+  <data key="d1">0.998773636132291</data>
+  <data key="d2">1</data>
+  <data key="d3">0.998773636132291</data>
+  <data key="d4">9.88e-12</data>
+  <data key="d5">2.64e-11</data>
+  <data key="d6">0.9975487762329179</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_05" target="Strain_02" id="primary">
+  <data key="d1">-0.9931480126689665</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9931480126689665</data>
+  <data key="d4">9.56e-09</data>
+  <data key="d5">1.09e-08</data>
+  <data key="d6">0.9863429750683176</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_05" target="Strain_03" id="primary">
+  <data key="d1">-0.9928413851863269</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9928413851863269</data>
+  <data key="d4">1.14e-08</data>
+  <data key="d5">1.30e-08</data>
+  <data key="d6">0.9857340161387044</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_05" target="Strain_04" id="primary">
+  <data key="d1">0.998605418723972</data>
+  <data key="d2">1</data>
+  <data key="d3">0.998605418723972</data>
+  <data key="d4">1.65e-11</data>
+  <data key="d5">4.41e-11</data>
+  <data key="d6">0.9972127823048795</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_05" target="Strain_05" id="primary">
+  <data key="d1">0.9987960335781932</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9987960335781932</data>
+  <data key="d4">9.18e-12</data>
+  <data key="d5">2.45e-11</data>
+  <data key="d6">0.9975935166915313</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_05" target="Strain_06" id="primary">
+  <data key="d1">-0.9935432553692991</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9935432553692991</data>
+  <data key="d4">7.55e-09</data>
+  <data key="d5">8.62e-09</data>
+  <data key="d6">0.9871282002898243</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_05" target="Strain_07" id="primary">
+  <data key="d1">0.9977537861840633</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9977537861840633</data>
+  <data key="d4">1.11e-10</data>
+  <data key="d5">2.96e-10</data>
+  <data key="d6">0.9955126178446335</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_05" target="Strain_08" id="primary">
+  <data key="d1">-0.9964447971779509</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9964447971779509</data>
+  <data key="d4">6.96e-10</data>
+  <data key="d5">7.60e-10</data>
+  <data key="d6">0.9929022338230077</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_06" target="Strain_01" id="primary">
+  <data key="d1">0.9996702647889201</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9996702647889201</data>
+  <data key="d4">5.17e-14</data>
+  <data key="d5">2.07e-13</data>
+  <data key="d6">0.9993406383031496</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_06" target="Strain_02" id="primary">
+  <data key="d1">-0.9959457411109987</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9959457411109987</data>
+  <data key="d4">1.18e-09</data>
+  <data key="d5">1.57e-09</data>
+  <data key="d6">0.9919079192371364</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_06" target="Strain_03" id="primary">
+  <data key="d1">-0.9957767151609768</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9957767151609768</data>
+  <data key="d4">1.38e-09</data>
+  <data key="d5">1.85e-09</data>
+  <data key="d6">0.9915712664567851</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_06" target="Strain_04" id="primary">
+  <data key="d1">0.9996631192190888</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9996631192190888</data>
+  <data key="d4">5.63e-14</data>
+  <data key="d5">2.25e-13</data>
+  <data key="d6">0.9993263519268382</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_06" target="Strain_05" id="primary">
+  <data key="d1">0.9994705248994715</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9994705248994715</data>
+  <data key="d4">3.44e-13</data>
+  <data key="d5">1.37e-12</data>
+  <data key="d6">0.9989413301428252</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_06" target="Strain_06" id="primary">
+  <data key="d1">-0.9963244468242969</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9963244468242969</data>
+  <data key="d4">7.95e-10</data>
+  <data key="d5">1.06e-09</data>
+  <data key="d6">0.9926624033397412</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_06" target="Strain_07" id="primary">
+  <data key="d1">0.9985760449804525</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9985760449804525</data>
+  <data key="d4">1.80e-11</data>
+  <data key="d5">7.18e-11</data>
+  <data key="d6">0.9971541176088027</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_06" target="Strain_08" id="primary">
+  <data key="d1">-0.9979413986672547</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9979413986672547</data>
+  <data key="d4">7.84e-11</data>
+  <data key="d5">3.14e-10</data>
+  <data key="d6">0.9958870351739566</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_07" target="Strain_01" id="primary">
+  <data key="d1">-0.9961576529251805</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9961576529251805</data>
+  <data key="d4">9.49e-10</data>
+  <data key="d5">9.49e-10</data>
+  <data key="d6">0.9923300694814045</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_07" target="Strain_02" id="primary">
+  <data key="d1">0.9995430660031027</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9995430660031027</data>
+  <data key="d4">1.91e-13</data>
+  <data key="d5">3.81e-13</data>
+  <data key="d6">0.999086340794883</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_07" target="Strain_03" id="primary">
+  <data key="d1">0.9998051360549388</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9998051360549388</data>
+  <data key="d4">6.31e-15</data>
+  <data key="d5">1.26e-14</data>
+  <data key="d6">0.9996103100818348</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_07" target="Strain_04" id="primary">
+  <data key="d1">-0.9958855908731287</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9958855908731287</data>
+  <data key="d4">1.25e-09</data>
+  <data key="d5">1.25e-09</data>
+  <data key="d6">0.9917881101087206</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_07" target="Strain_05" id="primary">
+  <data key="d1">-0.9960837325068421</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9960837325068421</data>
+  <data key="d4">1.02e-09</data>
+  <data key="d5">1.02e-09</data>
+  <data key="d6">0.9921828021647622</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_07" target="Strain_06" id="primary">
+  <data key="d1">0.9995670430928224</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9995670430928224</data>
+  <data key="d4">1.54e-13</data>
+  <data key="d5">3.07e-13</data>
+  <data key="d6">0.9991342736373283</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_07" target="Strain_07" id="primary">
+  <data key="d1">-0.996036064161801</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.996036064161801</data>
+  <data key="d4">1.08e-09</data>
+  <data key="d5">1.08e-09</data>
+  <data key="d6">0.9920878411109314</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_07" target="Strain_08" id="primary">
+  <data key="d1">0.9969267372354751</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9969267372354751</data>
+  <data key="d4">3.89e-10</data>
+  <data key="d5">5.18e-10</data>
+  <data key="d6">0.99386291941497</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_08" target="Strain_01" id="primary">
+  <data key="d1">0.9997416193751091</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9997416193751091</data>
+  <data key="d4">1.95e-14</data>
+  <data key="d5">1.56e-13</data>
+  <data key="d6">0.9994833055107655</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_08" target="Strain_02" id="primary">
+  <data key="d1">-0.9976631432597975</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9976631432597975</data>
+  <data key="d4">1.30e-10</data>
+  <data key="d5">2.08e-10</data>
+  <data key="d6">0.9953317474190193</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_08" target="Strain_03" id="primary">
+  <data key="d1">-0.997379095516932</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.997379095516932</data>
+  <data key="d4">2.06e-10</data>
+  <data key="d5">3.29e-10</data>
+  <data key="d6">0.9947650601741734</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_08" target="Strain_04" id="primary">
+  <data key="d1">0.9997299335423687</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9997299335423687</data>
+  <data key="d4">2.33e-14</data>
+  <data key="d5">1.86e-13</data>
+  <data key="d6">0.999459940020629</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_08" target="Strain_05" id="primary">
+  <data key="d1">0.999719226007853</data>
+  <data key="d2">1</data>
+  <data key="d3">0.999719226007853</data>
+  <data key="d4">2.72e-14</data>
+  <data key="d5">2.17e-13</data>
+  <data key="d6">0.9994385308497407</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_08" target="Strain_06" id="primary">
+  <data key="d1">-0.9975187373794265</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9975187373794265</data>
+  <data key="d4">1.65e-10</data>
+  <data key="d5">2.65e-10</data>
+  <data key="d6">0.9950436314230453</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_08" target="Strain_07" id="primary">
+  <data key="d1">0.9986787971093793</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9986787971093793</data>
+  <data key="d4">1.33e-11</data>
+  <data key="d5">7.18e-11</data>
+  <data key="d6">0.9973593397958369</data>
+  <data key="d7">pearson</data>
+</edge>
+<edge source="Met_08" target="Strain_08" id="primary">
+  <data key="d1">-0.9990724349092543</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9990724349092543</data>
+  <data key="d4">3.23e-12</data>
+  <data key="d5">2.59e-11</data>
+  <data key="d6">0.9981457301955062</data>
+  <data key="d7">pearson</data>
+</edge>
+</graph></graphml>

@@ -1,0 +1,439 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d4" for="edge" attr.name="Method" attr.type="string"/>
+<key id="d3" for="edge" attr.name="Absolute_Correlation_Score" attr.type="double"/>
+<key id="d2" for="edge" attr.name="Sign_Score" attr.type="long"/>
+<key id="d1" for="edge" attr.name="Correlation_Score" attr.type="double"/>
+<key id="d0" for="node" attr.name="node_names" attr.type="string"/>
+<graph edgedefault="directed"><node id="Met_01">
+  <data key="d0">Met_01</data>
+</node>
+<node id="Strain_01">
+  <data key="d0">Strain_01</data>
+</node>
+<node id="Strain_02">
+  <data key="d0">Strain_02</data>
+</node>
+<node id="Strain_03">
+  <data key="d0">Strain_03</data>
+</node>
+<node id="Strain_04">
+  <data key="d0">Strain_04</data>
+</node>
+<node id="Strain_05">
+  <data key="d0">Strain_05</data>
+</node>
+<node id="Strain_06">
+  <data key="d0">Strain_06</data>
+</node>
+<node id="Strain_07">
+  <data key="d0">Strain_07</data>
+</node>
+<node id="Strain_08">
+  <data key="d0">Strain_08</data>
+</node>
+<node id="Met_02">
+  <data key="d0">Met_02</data>
+</node>
+<node id="Met_03">
+  <data key="d0">Met_03</data>
+</node>
+<node id="Met_04">
+  <data key="d0">Met_04</data>
+</node>
+<node id="Met_05">
+  <data key="d0">Met_05</data>
+</node>
+<node id="Met_06">
+  <data key="d0">Met_06</data>
+</node>
+<node id="Met_07">
+  <data key="d0">Met_07</data>
+</node>
+<node id="Met_08">
+  <data key="d0">Met_08</data>
+</node>
+<edge source="Met_01" target="Strain_01" id="primary">
+  <data key="d1">0.9979007853441046</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9979007853441046</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_01" target="Strain_02" id="primary">
+  <data key="d1">0.9998912051562934</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9998912051562934</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_01" target="Strain_03" id="primary">
+  <data key="d1">0.9997740567211159</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9997740567211159</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_01" target="Strain_04" id="primary">
+  <data key="d1">0.997723311534483</data>
+  <data key="d2">1</data>
+  <data key="d3">0.997723311534483</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_01" target="Strain_05" id="primary">
+  <data key="d1">0.9975075936934246</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9975075936934246</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_01" target="Strain_06" id="primary">
+  <data key="d1">0.9995505168074311</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9995505168074311</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_01" target="Strain_07" id="primary">
+  <data key="d1">0.9973813020347696</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9973813020347696</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_01" target="Strain_08" id="primary">
+  <data key="d1">0.9985756921013723</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9985756921013723</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_02" target="Strain_01" id="primary">
+  <data key="d1">0.9977782752741841</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9977782752741841</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_02" target="Strain_02" id="primary">
+  <data key="d1">0.9998168166325165</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9998168166325165</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_02" target="Strain_03" id="primary">
+  <data key="d1">0.999775815846046</data>
+  <data key="d2">1</data>
+  <data key="d3">0.999775815846046</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_02" target="Strain_04" id="primary">
+  <data key="d1">0.9976075525933317</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9976075525933317</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_02" target="Strain_05" id="primary">
+  <data key="d1">0.997382176498782</data>
+  <data key="d2">1</data>
+  <data key="d3">0.997382176498782</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_02" target="Strain_06" id="primary">
+  <data key="d1">0.9995476719667846</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9995476719667846</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_02" target="Strain_07" id="primary">
+  <data key="d1">0.9972635814128866</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9972635814128866</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_02" target="Strain_08" id="primary">
+  <data key="d1">0.9983945728322163</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9983945728322163</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_03" target="Strain_01" id="primary">
+  <data key="d1">0.9989568354791512</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9989568354791512</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_03" target="Strain_02" id="primary">
+  <data key="d1">0.9951508300364418</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9951508300364418</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_03" target="Strain_03" id="primary">
+  <data key="d1">0.9956656467240089</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9956656467240089</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_03" target="Strain_04" id="primary">
+  <data key="d1">0.9986921077911664</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9986921077911664</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_03" target="Strain_05" id="primary">
+  <data key="d1">0.998888727053712</data>
+  <data key="d2">1</data>
+  <data key="d3">0.998888727053712</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_03" target="Strain_06" id="primary">
+  <data key="d1">0.995669188852669</data>
+  <data key="d2">1</data>
+  <data key="d3">0.995669188852669</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_03" target="Strain_07" id="primary">
+  <data key="d1">0.997392326105868</data>
+  <data key="d2">1</data>
+  <data key="d3">0.997392326105868</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_03" target="Strain_08" id="primary">
+  <data key="d1">0.9974582728125327</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9974582728125327</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_04" target="Strain_01" id="primary">
+  <data key="d1">0.9977782752741841</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9977782752741841</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_04" target="Strain_02" id="primary">
+  <data key="d1">0.9998168166325164</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9998168166325164</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_04" target="Strain_03" id="primary">
+  <data key="d1">0.999775815846046</data>
+  <data key="d2">1</data>
+  <data key="d3">0.999775815846046</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_04" target="Strain_04" id="primary">
+  <data key="d1">0.9976075525933318</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9976075525933318</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_04" target="Strain_05" id="primary">
+  <data key="d1">0.997382176498782</data>
+  <data key="d2">1</data>
+  <data key="d3">0.997382176498782</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_04" target="Strain_06" id="primary">
+  <data key="d1">0.9995476719667846</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9995476719667846</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_04" target="Strain_07" id="primary">
+  <data key="d1">0.9972635814128866</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9972635814128866</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_04" target="Strain_08" id="primary">
+  <data key="d1">0.9983945728322162</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9983945728322162</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_05" target="Strain_01" id="primary">
+  <data key="d1">0.9990309065917781</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9990309065917781</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_05" target="Strain_02" id="primary">
+  <data key="d1">0.9954346524807198</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9954346524807198</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_05" target="Strain_03" id="primary">
+  <data key="d1">0.9959922888663596</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9959922888663596</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_05" target="Strain_04" id="primary">
+  <data key="d1">0.9987854376753259</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9987854376753259</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_05" target="Strain_05" id="primary">
+  <data key="d1">0.9992319015442191</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9992319015442191</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_05" target="Strain_06" id="primary">
+  <data key="d1">0.9960415243219468</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9960415243219468</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_05" target="Strain_07" id="primary">
+  <data key="d1">0.9978464389696375</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9978464389696375</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_05" target="Strain_08" id="primary">
+  <data key="d1">0.9974349140899997</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9974349140899997</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_06" target="Strain_01" id="primary">
+  <data key="d1">0.9996523221065376</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9996523221065376</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_06" target="Strain_02" id="primary">
+  <data key="d1">0.9973050729195952</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9973050729195952</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_06" target="Strain_03" id="primary">
+  <data key="d1">0.9977345556808654</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9977345556808654</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_06" target="Strain_04" id="primary">
+  <data key="d1">0.9996138741359932</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9996138741359932</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_06" target="Strain_05" id="primary">
+  <data key="d1">0.9994078529642287</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9994078529642287</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_06" target="Strain_06" id="primary">
+  <data key="d1">0.9978201444194111</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9978201444194111</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_06" target="Strain_07" id="primary">
+  <data key="d1">0.9982554182397937</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9982554182397937</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_06" target="Strain_08" id="primary">
+  <data key="d1">0.9985076238416786</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9985076238416786</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_07" target="Strain_01" id="primary">
+  <data key="d1">0.9977782752741841</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9977782752741841</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_07" target="Strain_02" id="primary">
+  <data key="d1">0.9998168166325165</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9998168166325165</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_07" target="Strain_03" id="primary">
+  <data key="d1">0.999775815846046</data>
+  <data key="d2">1</data>
+  <data key="d3">0.999775815846046</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_07" target="Strain_04" id="primary">
+  <data key="d1">0.9976075525933317</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9976075525933317</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_07" target="Strain_05" id="primary">
+  <data key="d1">0.997382176498782</data>
+  <data key="d2">1</data>
+  <data key="d3">0.997382176498782</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_07" target="Strain_06" id="primary">
+  <data key="d1">0.9995476719667846</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9995476719667846</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_07" target="Strain_07" id="primary">
+  <data key="d1">0.9972635814128866</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9972635814128866</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_07" target="Strain_08" id="primary">
+  <data key="d1">0.9983945728322163</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9983945728322163</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_08" target="Strain_01" id="primary">
+  <data key="d1">0.9996730125751753</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9996730125751753</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_08" target="Strain_02" id="primary">
+  <data key="d1">0.9983179717600809</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9983179717600809</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_08" target="Strain_03" id="primary">
+  <data key="d1">0.9986339207511633</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9986339207511633</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_08" target="Strain_04" id="primary">
+  <data key="d1">0.9996874479971513</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9996874479971513</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_08" target="Strain_05" id="primary">
+  <data key="d1">0.9996053628427778</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9996053628427778</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_08" target="Strain_06" id="primary">
+  <data key="d1">0.9983155114431013</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9983155114431013</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_08" target="Strain_07" id="primary">
+  <data key="d1">0.9982540113830833</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9982540113830833</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+<edge source="Met_08" target="Strain_08" id="primary">
+  <data key="d1">0.9992594481146497</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9992594481146497</data>
+  <data key="d4">distance_correlation</data>
+</edge>
+</graph></graphml>

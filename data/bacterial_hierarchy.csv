@@ -1,0 +1,9 @@
+feature_id,Family,Genus,Species
+Strain_01,Bacillaceae,Bacillus,Bacillus_alpha
+Strain_02,Bacillaceae,Bacillus,Bacillus_beta
+Strain_03,Lactobacillaceae,Lactobacillus,Lactobacillus_alpha
+Strain_04,Lactobacillaceae,Lactobacillus,Lactobacillus_beta
+Strain_05,Bacteroidaceae,Bacteroides,Bacteroides_alpha
+Strain_06,Bacteroidaceae,Bacteroides,Bacteroides_beta
+Strain_07,Prevotellaceae,Prevotella,Prevotella_alpha
+Strain_08,Prevotellaceae,Prevotella,Prevotella_beta

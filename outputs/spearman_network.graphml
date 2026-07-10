@@ -1,0 +1,634 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d7" for="edge" attr.name="Method" attr.type="string"/>
+<key id="d6" for="edge" attr.name="R2" attr.type="double"/>
+<key id="d5" for="edge" attr.name="BH_Corrected_P_Value" attr.type="string"/>
+<key id="d4" for="edge" attr.name="P_Value" attr.type="string"/>
+<key id="d3" for="edge" attr.name="Absolute_Correlation_Score" attr.type="double"/>
+<key id="d2" for="edge" attr.name="Sign_Score" attr.type="long"/>
+<key id="d1" for="edge" attr.name="Correlation_Score" attr.type="double"/>
+<key id="d0" for="node" attr.name="node_names" attr.type="string"/>
+<graph edgedefault="directed"><node id="Met_01">
+  <data key="d0">Met_01</data>
+</node>
+<node id="Strain_01">
+  <data key="d0">Strain_01</data>
+</node>
+<node id="Met_02">
+  <data key="d0">Met_02</data>
+</node>
+<node id="Met_03">
+  <data key="d0">Met_03</data>
+</node>
+<node id="Met_04">
+  <data key="d0">Met_04</data>
+</node>
+<node id="Met_05">
+  <data key="d0">Met_05</data>
+</node>
+<node id="Met_06">
+  <data key="d0">Met_06</data>
+</node>
+<node id="Met_07">
+  <data key="d0">Met_07</data>
+</node>
+<node id="Met_08">
+  <data key="d0">Met_08</data>
+</node>
+<node id="Strain_02">
+  <data key="d0">Strain_02</data>
+</node>
+<node id="Strain_03">
+  <data key="d0">Strain_03</data>
+</node>
+<node id="Strain_04">
+  <data key="d0">Strain_04</data>
+</node>
+<node id="Strain_05">
+  <data key="d0">Strain_05</data>
+</node>
+<node id="Strain_06">
+  <data key="d0">Strain_06</data>
+</node>
+<node id="Strain_07">
+  <data key="d0">Strain_07</data>
+</node>
+<node id="Strain_08">
+  <data key="d0">Strain_08</data>
+</node>
+<edge source="Met_01" target="Strain_01" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_01" target="Strain_02" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_01" target="Strain_03" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_01" target="Strain_04" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_01" target="Strain_05" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_01" target="Strain_06" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_01" target="Strain_07" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_01" target="Strain_08" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_02" target="Strain_01" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_02" target="Strain_02" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_02" target="Strain_03" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_02" target="Strain_04" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_02" target="Strain_05" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_02" target="Strain_06" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_02" target="Strain_07" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_02" target="Strain_08" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_03" target="Strain_01" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_03" target="Strain_02" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_03" target="Strain_03" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_03" target="Strain_04" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_03" target="Strain_05" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_03" target="Strain_06" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_03" target="Strain_07" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_03" target="Strain_08" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_04" target="Strain_01" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_04" target="Strain_02" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_04" target="Strain_03" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_04" target="Strain_04" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_04" target="Strain_05" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_04" target="Strain_06" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_04" target="Strain_07" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_04" target="Strain_08" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_05" target="Strain_01" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_05" target="Strain_02" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_05" target="Strain_03" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_05" target="Strain_04" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_05" target="Strain_05" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_05" target="Strain_06" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_05" target="Strain_07" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_05" target="Strain_08" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_06" target="Strain_01" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_06" target="Strain_02" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_06" target="Strain_03" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_06" target="Strain_04" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_06" target="Strain_05" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_06" target="Strain_06" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_06" target="Strain_07" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_06" target="Strain_08" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_07" target="Strain_01" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_07" target="Strain_02" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_07" target="Strain_03" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_07" target="Strain_04" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_07" target="Strain_05" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_07" target="Strain_06" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_07" target="Strain_07" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_07" target="Strain_08" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_08" target="Strain_01" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_08" target="Strain_02" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_08" target="Strain_03" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_08" target="Strain_04" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_08" target="Strain_05" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_08" target="Strain_06" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_08" target="Strain_07" id="primary">
+  <data key="d1">0.9999999999999999</data>
+  <data key="d2">1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+<edge source="Met_08" target="Strain_08" id="primary">
+  <data key="d1">-0.9999999999999999</data>
+  <data key="d2">-1</data>
+  <data key="d3">0.9999999999999999</data>
+  <data key="d4">6.65e-64</data>
+  <data key="d5">6.65e-64</data>
+  <data key="d6">0.9999999999999998</data>
+  <data key="d7">spearman</data>
+</edge>
+</graph></graphml>
