@@ -6,8 +6,15 @@ build-backend = "setuptools.build_meta"
 name = "corromics"
 version = "0.1.0"
 description = "Minimal cross-omics correlation tools"
+readme = "README.md"
+license = {file = "LICENSE"}
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.24", "pandas>=2.0", "scipy>=1.10", "networkx>=3.0"]
+
+[project.urls]
+Repository = "https://github.com/abzer005/corromics_python_package"
+Application = "https://github.com/Functional-Metabolomics-Lab/Corromics"
+Webapp = "https://corromics.gnps2.org/"
 
 [project.optional-dependencies]
 notebook = ["jupyter>=1.0", "matplotlib>=3.7"]
